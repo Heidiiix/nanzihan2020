@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>男子漢漬料本舖 - 新年菜單</title>
+    <style>
+        :root {
+            --bg-color: #030812;
+            --accent-gold: #d4af37;
+            --muted-gold: #b2945a;
+            --text-gray: #8e9aaf;
+            --border-color: rgba(212, 175, 55, 0.4); /* 增加透明度使其更明顯 */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--accent-gold);
+            font-family: "Constantia", "Georgia", "PingFang TC", "Microsoft JhengHei", serif;
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .menu-container {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        header {
+            margin-bottom: 60px;
+        }
+
+        .brand-title {
+            font-size: 1.8rem;
+            letter-spacing: 8px;
+            font-weight: 300;
+            margin-bottom: 8px;
+        }
+
+        .brand-sub {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        /* 強化後的大標題線條 */
+        h2 {
+            font-size: 1.1rem;
+            letter-spacing: 5px;
+            margin: 70px 0 45px 0;
+            color: var(--accent-gold); /* 改為正金色 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 400;
+        }
+
+        h2::before, h2::after {
+            content: "";
+            flex: 1;
+            height: 1.5px; /* 增加粗度 */
+            background: var(--accent-gold); /* 使用實心金色 */
+            margin: 0 20px;
+            opacity: 0.8; /* 略帶質感透明度 */
+        }
+
+        .menu-item {
+            margin-bottom: 45px;
+        }
+
+        .tagline {
+            font-size: 0.75rem;
+            color: var(--text-gray);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .name-row {
+            font-size: 1.2rem;
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .item-zh {
+            font-weight: 500;
+            letter-spacing: 2px;
+        }
+
+        .item-en {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            font-style: italic;
+        }
+
+        .special-note {
+            font-size: 0.9rem;
+            margin-top: 12px;
+            color: #bd3131;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 90px;
+            padding-bottom: 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .qrcode-wrapper {
+            border: 1px solid var(--accent-gold);
+            padding: 10px;
+            display: inline-block;
+            margin-bottom: 30px;
+            background-color: transparent;
+        }
+
+        .qrcode-wrapper img {
+            display: block;
+            width: 150px;
+            height: 150px;
+            background-color: white;
+            padding: 5px;
+        }
+
+        .footer-text {
+            font-size: 1.1rem;
+            color: var(--accent-gold);
+            letter-spacing: 6px;
+            font-weight: bold;
+            border-top: 1.5px solid var(--accent-gold); /* 頁尾線條也同步強化 */
+            padding-top: 20px;
+            width: 100%;
+        }
+
+        .copyright {
+            font-size: 0.75rem;
+            color: var(--text-gray);
+            margin-top: 20px;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <header>
+            <div class="brand-title">男子漢漬料本舖</div>
+            <div class="brand-sub">IG: nanzihan2020</div>
+        </header>
+
+        <h2>新年限定 PRE-ORDER</h2>
+        
+        <div class="menu-item">
+            <div class="tagline">Q彈鮮爽．實料滿袋</div>
+            <div class="name-row">
+                <span class="item-zh">重磅滷鮑魚</span>
+                <span class="item-en">(Heavy-Pack Braised Abalone)</span>
+            </div>
+            <div class="special-note">匠心之作 首波預定</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="tagline">骨酥肉嫩．化境之味</div>
+            <div class="name-row">
+                <span class="item-zh">琥珀酥骨秋刀魚</span>
+                <span class="item-en">(Velvet Bone Sanma)</span>
+            </div>
+            <div class="special-note">純粹萃取 即刻預留</div>
+        </div>
+
+        <h2>手作漬料 SAUCES</h2>
+        
+        <div class="menu-item">
+            <div class="tagline">萬能熱食伴侶</div>
+            <div class="name-row">
+                <span class="item-zh">味噌辣醬</span>
+                <span class="item-en">(Spicy Miso Sauce)</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="tagline">絲絲極鮮．一匙升級</div>
+            <div class="name-row">
+                <span class="item-zh">干貝醬</span>
+                <span class="item-en">(Dried Scallop Sauce)</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="tagline">復刻家味．拌麵神器</div>
+            <div class="name-row">
+                <span class="item-zh">蔥油醬</span>
+                <span class="item-en">(Scallion Oil)</span>
+            </div>
+        </div>
+
+        <h2>佐餐小食 SIDE DISHES</h2>
+
+        <div class="menu-item">
+            <div class="tagline">郁金熟成．佐餐神器</div>
+            <div class="name-row">
+                <span class="item-zh">黃金泡菜</span>
+                <span class="item-en">(Golden Kimchi)</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="tagline">秘製微醺．星級冷盤</div>
+            <div class="name-row">
+                <span class="item-zh">花雕醉蝦</span>
+                <span class="item-en">(Drunken Shrimp)</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="qrcode-wrapper">
+                <img src="https://quickchart.io/qr?text=https%3A%2F%2Fwww.instagram.com%2Fnanzihan2020%3Figsh%3DMWoyMzUyMzFkd3ZzbQ%3D%3D&size=200" alt="Instagram QR Code">
+            </div>
+            <div class="footer-text">SCAN FOR LATEST UPDATES</div>
+            <div class="copyright">© 2026 NAN ZI HAN 2020</div>
+        </div>
+    </div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>男子漢漬料本舖 - 新年菜單</title>
+    <style>
+        :root {
+            --bg-color: #030812;
+            --accent-gold: #d4af37;
+            --muted-gold: #b2945a;
+            --text-gray: #8e9aaf;
+            --border-color: rgba(212, 175, 55, 0.4); /* 增加透明度使其更明顯 */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--accent-gold);
+            font-family: "Constantia", "Georgia", "PingFang TC", "Microsoft JhengHei", serif;
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .menu-container {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        header {
+            margin-bottom: 60px;
+        }
+
+        .brand-title {
+            font-size: 1.8rem;
+            letter-spacing: 8px;
+            font-weight: 300;
+            margin-bottom: 8px;
+        }
+
+        .brand-sub {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        /* 強化後的大標題線條 */
+        h2 {
+            font-size: 1.1rem;
+            letter-spacing: 5px;
+            margin: 70px 0 45px 0;
+            color: var(--accent-gold); /* 改為正金色 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 400;
+        }
+
+        h2::before, h2::after {
+            content: "";
+            flex: 1;
+            height: 1.5px; /* 增加粗度 */
+            background: var(--accent-gold); /* 使用實心金色 */
+            margin: 0 20px;
+            opacity: 0.8; /* 略帶質感透明度 */
+        }
+
+        .menu-item {
+            margin-bottom: 45px;
+        }
+
+        .tagline {
+            font-size: 0.75rem;
+            color: var(--text-gray);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .name-row {
+            font-size: 1.2rem;
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .item-zh {
+            font-weight: 500;
+            letter-spacing: 2px;
+        }
+
+        .item-en {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            font-style: italic;
+        }
+
+        .special-note {
+            font-size: 0.9rem;
+            margin-top: 12px;
+            color: #bd3131;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 90px;
+            padding-bottom: 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .qrcode-wrapper {
+            border: 1px solid var(--accent-gold);
+            padding: 10px;
+            display: inline-block;
+            margin-bottom: 30px;
+            background-color: transparent;
+        }
+
+        .qrcode-wrapper img {
+            display: block;
+            width: 150px;
+            height: 150px;
+            background-color: white;
+            padding: 5px;
+        }
+
+        .footer-text {
+            font-size: 1.1rem;
+            color: var(--accent-gold);
+            letter-spacing: 6px;
+            font-weight: bold;
+            border-top: 1.5px solid var(--accent-gold); /* 頁尾線條也同步強化 */
+            padding-top: 20px;
+            width: 100%;
+        }
+
+        .copyright {
+            font-size: 0.75rem;
+            color: var(--text-gray);
+            margin-top: 20px;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <header>
+            <div class="brand-title">男子漢漬料本舖</div>
+            <div class="brand-sub">Premium Handcrafted Sauce</div>
+        </header>
+
+        <h2>新年限定 PRE-ORDER</h2>
+        
+        <div class="menu-item">
+            <div class="tagline">Q彈鮮爽．實料滿袋</div>
+            <div class="name-row">
+                <span class="item-zh">重磅滷鮑魚</span>
+                <span class="item-en">(Heavy-Pack Braised Abalone)</span>
+            </div>
+            <div class="special-note">匠心之作 首波預定</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="tagline">骨酥肉嫩．化境之味</div>
+            <div class="name-row">
+                <span class="item-zh">琥珀酥骨秋刀魚</span>
+                <span class="item-en">(Velvet Bone Sanma)</span>
+            </div>
+            <div class="special-note">純粹萃取 即刻預留</div>
+        </div>
+
+        <h2>手作漬料 SAUCES</h2>
+        
+        <div class="menu-item">
+            <div class="tagline">萬能熱食伴侶</div>
+            <div class="name-row">
+                <span class="item-zh">味噌辣醬</span>
+                <span class="item-en">(Spicy Miso Sauce)</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="tagline">絲絲極鮮．一匙升級</div>
+            <div class="name-row">
+                <span class="item-zh">干貝醬</span>
+                <span class="item-en">(Dried Scallop Sauce)</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="tagline">復刻家味．拌麵神器</div>
+            <div class="name-row">
+                <span class="item-zh">蔥油醬</span>
+                <span class="item-en">(Scallion Oil)</span>
+            </div>
+        </div>
+
+        <h2>佐餐小食 SIDE DISHES</h2>
+
+        <div class="menu-item">
+            <div class="tagline">郁金熟成．佐餐神器</div>
+            <div class="name-row">
+                <span class="item-zh">黃金泡菜</span>
+                <span class="item-en">(Golden Kimchi)</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="tagline">秘製微醺．星級冷盤</div>
+            <div class="name-row">
+                <span class="item-zh">花雕醉蝦</span>
+                <span class="item-en">(Drunken Shrimp)</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="qrcode-wrapper">
+                <img src="https://quickchart.io/qr?text=https%3A%2F%2Fwww.instagram.com%2Fnanzihan2020%3Figsh%3DMWoyMzUyMzFkd3ZzbQ%3D%3D&size=200" alt="Instagram QR Code">
+            </div>
+            <div class="footer-text">SCAN FOR LATEST UPDATES</div>
+            <div class="copyright">© 2026 NAN ZI HAN 2020</div>
+        </div>
+    </div>
+
+</body>
+</html>
